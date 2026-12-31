@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#D99B7F">
+  <meta name="description" content="A little collection of our 2026 moments. Happy New Year 2027!
+  ">
+  <title>Our Little 2026 — Happy New Year 2027</title>
+  <link rel="preload" href="styles.css" as="style">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to memories</a>
+
+  <!-- Background song: add your MP3 as assets/music/new-year-song.mp3. -->
+  <audio id="background-music" autoplay loop preload="auto" aria-hidden="true">
+    <source src="assets/music/new-year-song.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="winter-overlay" aria-hidden="true">
+    <div class="snow-layer" id="snow-layer"></div>
+
+    <!-- Small, decorative reindeer peeking in from the left edge. -->
+    <svg class="edge-character reindeer" viewBox="0 0 120 150" role="presentation">
+      <path d="M37 57 C18 45 17 23 24 10 C28 27 36 29 43 32 C39 18 47 7 56 2 C52 20 56 30 63 39" fill="none" stroke="#71866F" stroke-width="5" stroke-linecap="round"/>
+      <path d="M69 50 C82 35 83 18 78 8 C74 24 66 27 60 31 C64 17 58 7 51 2" fill="none" stroke="#71866F" stroke-width="5" stroke-linecap="round"/>
+      <path d="M24 73 C24 48 43 37 63 41 C86 44 98 62 94 87 C90 112 71 128 47 119 C29 112 21 94 24 73Z" fill="#DCCAB6"/>
+      <path d="M31 83 C21 82 10 89 8 101 C20 105 31 101 39 94" fill="#DCCAB6"/>
+      <ellipse cx="85" cy="88" rx="14" ry="11" fill="#F5EDE1"/>
+      <circle cx="82" cy="68" r="3.5" fill="#3B080D"/>
+      <circle cx="91" cy="91" r="5" fill="#8B1E2B"/>
+      <path d="M51 117 Q62 128 78 117" fill="none" stroke="#71866F" stroke-width="3" stroke-linecap="round"/>
+      <path d="M30 107 Q55 119 83 107 L79 121 Q54 132 34 119Z" fill="#8B1E2B" opacity=".9"/>
+    </svg>
+
+    <!-- A quiet winter Santa accent on the right edge. -->
+    <svg class="edge-character santa" viewBox="0 0 120 160" role="presentation">
+      <path d="M25 56 C31 17 62 2 88 20 C103 30 108 48 101 63 C80 48 53 48 25 56Z" fill="#8B1E2B"/>
+      <path d="M30 56 C50 35 79 33 100 48 L99 67 C76 60 51 61 30 72Z" fill="#FAF6F0"/>
+      <circle cx="65" cy="80" r="34" fill="#E6CCB4"/>
+      <path d="M33 83 C38 101 49 111 65 113 C84 111 97 95 99 80 C88 91 79 94 65 94 C51 94 41 90 33 83Z" fill="#FAF6F0"/>
+      <circle cx="54" cy="77" r="3.5" fill="#3B080D"/>
+      <circle cx="76" cy="77" r="3.5" fill="#3B080D"/>
+      <path d="M59 87 Q65 93 71 87" stroke="#8B1E2B" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path d="M28 125 Q64 105 102 125 L111 160 L18 160Z" fill="#A4B8A2"/>
+      <path d="M17 125 Q65 111 111 125" stroke="#FAF6F0" stroke-width="10" stroke-linecap="round" fill="none"/>
+    </svg>
+
+    <svg class="snowy-pines" viewBox="0 0 1440 150" preserveAspectRatio="none" role="presentation">
+      <path d="M0 117 Q130 94 245 119 T490 113 T740 121 T980 112 T1210 121 T1440 107 V150 H0Z" fill="#fff" opacity=".72"/>
+      <g fill="#A4B8A2" opacity=".78">
+        <path d="M40 128 L70 67 L100 128 H84 L110 148 H30 L56 128Z"/>
+        <path d="M140 140 L166 88 L192 140 H178 L199 151 H132 L153 140Z"/>
+        <path d="M1190 140 L1222 75 L1254 140 H1238 L1265 151 H1179 L1206 140Z"/>
+        <path d="M1320 130 L1350 65 L1380 130 H1365 L1390 148 H1310 L1335 130Z"/>
+      </g>
+    </svg>
+  </div>
+
+  <main id="main">
+    <!-- 01 / ROLLING WALL -->
+    <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+      <div class="hero-marquee" aria-hidden="true">
+        <div class="marquee-row marquee-row--top" id="marquee-top"></div>
+        <div class="marquee-row marquee-row--bottom" id="marquee-bottom"></div>
+      </div>
+
+      <div class="hero-copy">
+        <p class="eyebrow">A little collection of our 2026</p>
+        <h1 id="hero-title">HAPPY<br>NEW YEAR</h1>
+        <p class="hero-script">Entering 2027</p>
+        <p class="hero-subtitle">For the people who made ordinary days feel special.</p>
+        <a class="scroll-cue" href="#wheel">
+          <span>Scroll to wander through our memories</span>
+          <span class="scroll-arrow" aria-hidden="true">↓</span>
+        </a>
+      </div>
+      <span class="hero-index" aria-hidden="true">01 — 04</span>
+    </section>
+
+    <!-- 02 / PHOTO WHEEL -->
+    <section class="wheel-section section-shell" id="wheel" aria-labelledby="wheel-heading">
+      <div class="section-heading">
+        <p class="eyebrow">02 / Spin through the year</p>
+        <h2 id="wheel-heading">A year in little moments</h2>
+        <p>Give the wheel a gentle spin. Every picture holds a story.</p>
+      </div>
+
+      <div class="wheel-layout">
+        <svg class="wheel-curve-label" viewBox="0 0 90 380" aria-hidden="true">
+          <defs>
+            <path id="wheel-text-path" d="M 70 12 C 4 95 4 285 70 368" />
+          </defs>
+          <text>
+            <textPath href="#wheel-text-path">HAPPY NEW YEAR ✦ 2027 ✦ HAPPY NEW YEAR ✦</textPath>
+          </text>
+        </svg>
+
+        <div class="wheel-stage" id="wheel-stage" aria-label="Interactive memory wheel. Drag up or down to spin, or use the arrow buttons.">
+          <div class="wheel-items" id="wheel-items"></div>
+          <div class="wheel-center-mark" aria-hidden="true">✳</div>
+        </div>
+
+        <div class="wheel-date" aria-hidden="true">
+          <strong>01 JAN</strong>
+          <span>/ 2027</span>
+          <small>Swipe<br>to spin ↕</small>
+        </div>
+      </div>
+      <div class="wheel-controls" aria-label="Memory wheel controls">
+        <button class="quiet-button" id="wheel-prev" type="button" aria-label="Previous memory">←</button>
+        <span class="wheel-position" id="wheel-position" aria-live="polite">01 / 20</span>
+        <button class="quiet-button" id="wheel-next" type="button" aria-label="Next memory">→</button>
+      </div>
+    </section>
+
+    <!-- 03 / POLAROID WALL -->
+    <section class="wall-section section-shell" id="wall" aria-labelledby="wall-heading">
+      <div class="section-heading section-heading--wall">
+        <p class="eyebrow">03 / The people, the places, the chaos</p>
+        <h2 id="wall-heading">The Polaroid Wall</h2>
+        <p>Little pieces of a year we get to keep.</p>
+      </div>
+      <div class="polaroid-grid" id="polaroid-grid" aria-label="Collection of friend memories"></div>
+      <p class="wall-footnote">Made of shared moments, saved for the years ahead. <span>✳</span></p>
+    </section>
+
+    <footer class="site-footer">
+      <p>Here’s to more stories, more laughter, and more us.</p>
+      <strong>Happy New Year 2027 <span aria-hidden="true">✦</span></strong>
+      <small>With love, from all of us.</small>
+    </footer>
+  </main>
+
+  <!-- 04 / TAP TO VIEW -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-name" aria-describedby="lightbox-note" hidden>
+    <button class="lightbox-backdrop" type="button" data-close-lightbox aria-label="Close photo viewer"></button>
+    <div class="lightbox-panel" role="document">
+      <button class="lightbox-close" type="button" id="lightbox-close" aria-label="Close photo viewer">×</button>
+      <button class="lightbox-nav lightbox-nav--prev" type="button" id="lightbox-prev" aria-label="Previous photo">‹</button>
+      <figure class="lightbox-polaroid" id="lightbox-swipe-surface">
+        <img id="lightbox-image" src="" alt="" draggable="false">
+        <figcaption>
+          <span class="lightbox-tag" id="lightbox-tag">A LITTLE MEMORY</span>
+          <strong id="lightbox-name">Friend's name</strong>
+          <span id="lightbox-caption">A moment worth keeping.</span>
+          <small id="lightbox-note">A note from 2026.</small>
+        </figcaption>
+      </figure>
+      <button class="lightbox-nav lightbox-nav--next" type="button" id="lightbox-next" aria-label="Next photo">›</button>
+      <p class="lightbox-counter" id="lightbox-counter" aria-live="polite">01 / 20</p>
+    </div>
+  </div>
+
+  <noscript>
+    <div class="noscript-note">This little memory wall needs JavaScript to arrange the photos and open the viewer.</div>
+  </noscript>
+</body>
+</html>
