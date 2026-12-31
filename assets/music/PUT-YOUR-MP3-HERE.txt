@@ -1,0 +1,4 @@
+Place your MP3 in this folder and name it exactly:
+new-year-song.mp3
+
+The website loads it from assets/music/new-year-song.mp3.
